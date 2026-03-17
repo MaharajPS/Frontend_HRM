@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HR Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>HR Management System</h1>
+
+<!-- ROLE SELECTION -->
+<div class="role-box">
+  <label>
+    <input type="checkbox" id="hrToggle" onchange="toggleRole()">
+    Login as HR
+  </label>
+  <span id="roleText">Current Role: Employee</span>
+</div>
+
+<div class="container">
+
+  <!-- EVENTS -->
+  <div class="card">
+    <h2>📅 Events</h2>
+    <input id="eventTitle" placeholder="Event name">
+    <input type="date" id="eventDate">
+    <button onclick="addEvent()">Add Event</button>
+    <ul id="eventList"></ul>
+  </div>
+
+  <!-- LEAVE -->
+  <div class="card">
+    <h2>📝 Leave Requests</h2>
+    <input id="empName" placeholder="Employee Name">
+    <input id="leaveReason" placeholder="Reason">
+    <button onclick="requestLeave()">Request Leave</button>
+    <ul id="leaveList"></ul>
+  </div>
+
+  <!-- MEETINGS -->
+  <div class="card">
+    <h2>🤝 Meetings</h2>
+    <input id="meetingTitle" placeholder="Meeting Title">
+    <input type="date" id="meetingDate">
+    <input type="time" id="meetingTime">
+    <button onclick="addMeeting()">Schedule</button>
+    <ul id="meetingList"></ul>
+  </div>
+
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
